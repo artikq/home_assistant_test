@@ -1,0 +1,10 @@
+{
+  "domain": "hello_world",
+  "name": "Hello World",
+  "documentation": "https://github.com/example/hello_world",
+  "version": "1.0.0",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": [],
+  "iot_class": "local_polling"
+}
